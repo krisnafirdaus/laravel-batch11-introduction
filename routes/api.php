@@ -1,0 +1,1 @@
+// migrations -> model -> controller -> routes
